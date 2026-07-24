@@ -1,0 +1,40 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "stock_id": "2382",
+      "MarginShortSalesPreviousDayBalance": 1893000,
+      "MarginShortSalesShortSales": 16000,
+      "MarginShortSalesShortCovering": 215000,
+      "MarginShortSalesStockRedemption": 5000,
+      "MarginShortSalesCurrentDayBalance": 1689000,
+      "MarginShortSalesQuota": 965656858,
+      "SBLShortSalesPreviousDayBalance": 29847783,
+      "SBLShortSalesShortSales": 369000,
+      "SBLShortSalesReturns": 16000,
+      "SBLShortSalesAdjustments": 0,
+      "SBLShortSalesCurrentDayBalance": 30200783,
+      "SBLShortSalesQuota": 8965935,
+      "SBLShortSalesShortCovering": 0,
+      "date": "2024-07-17"
+    },
+    {
+      "stock_id": "2382",
+      "MarginShortSalesPreviousDayBalance": 1689000,
+      "MarginShortSalesShortSales": 86000,
+      "MarginShortSalesShortCovering": 255000,
+      "MarginShortSalesStockRedemption": 2000,
+      "MarginShortSalesCurrentDayBalance": 1518000,
+      "MarginShortSalesQuota": 965656858,
+      "SBLShortSalesPreviousDayBalance": 30200783,
+      "SBLShortSalesShortSales": 5123000,
+      "SBLShortSalesReturns": 952000,
+      "SBLShortSalesAdjustments": 0,
+      "SBLShortSalesCurrentDayBalance": 34371783,
+      "SBLShortSalesQuota": 9264411,
+      "SBLShortSalesShortCovering": 0,
+      "date": "2024-07-18"
+    }
+  ]
+}

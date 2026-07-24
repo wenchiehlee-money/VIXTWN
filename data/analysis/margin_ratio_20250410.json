@@ -1,0 +1,17 @@
+{
+  "date": "2025-04-10",
+  "margin_ratio": 2811404.79,
+  "margin_stock_value_nt": 180539672000.0,
+  "margin_balance_nt": 6421689.0,
+  "margin_balance_billions": 0.06421689,
+  "stocks_count": 20,
+  "sentiment": "正常",
+  "risk_level": "低",
+  "investment_signal": "觀望",
+  "margin_net_flow": -0.00027797,
+  "total_margin_activity": 0.00638195,
+  "warning_threshold": 140,
+  "danger_threshold": 130,
+  "panic_threshold": 120,
+  "calculation_time": "2025-07-24T14:59:29.254973"
+}

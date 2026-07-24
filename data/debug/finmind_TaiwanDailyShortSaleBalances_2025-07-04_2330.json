@@ -1,0 +1,23 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "stock_id": "2330",
+      "MarginShortSalesPreviousDayBalance": 431000,
+      "MarginShortSalesShortSales": 35000,
+      "MarginShortSalesShortCovering": 14000,
+      "MarginShortSalesStockRedemption": 16000,
+      "MarginShortSalesCurrentDayBalance": 436000,
+      "MarginShortSalesQuota": 6483153880,
+      "SBLShortSalesPreviousDayBalance": 27131509,
+      "SBLShortSalesShortSales": 1000,
+      "SBLShortSalesReturns": 0,
+      "SBLShortSalesAdjustments": 0,
+      "SBLShortSalesCurrentDayBalance": 27132509,
+      "SBLShortSalesQuota": 10692613,
+      "SBLShortSalesShortCovering": 0,
+      "date": "2025-07-04"
+    }
+  ]
+}

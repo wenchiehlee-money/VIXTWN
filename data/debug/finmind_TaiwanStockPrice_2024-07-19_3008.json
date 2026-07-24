@@ -1,0 +1,18 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "date": "2024-07-19",
+      "stock_id": "3008",
+      "Trading_Volume": 2246121,
+      "Trading_money": 6534360675,
+      "open": 2995.0,
+      "max": 3005.0,
+      "min": 2865.0,
+      "close": 2900.0,
+      "spread": -110.0,
+      "Trading_turnover": 12758
+    }
+  ]
+}

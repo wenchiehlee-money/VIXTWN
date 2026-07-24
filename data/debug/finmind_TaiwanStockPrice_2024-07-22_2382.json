@@ -1,0 +1,30 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "date": "2024-07-22",
+      "stock_id": "2382",
+      "Trading_Volume": 24908600,
+      "Trading_money": 7208276097,
+      "open": 296.0,
+      "max": 298.5,
+      "min": 283.0,
+      "close": 288.0,
+      "spread": -9.0,
+      "Trading_turnover": 30098
+    },
+    {
+      "date": "2024-07-23",
+      "stock_id": "2382",
+      "Trading_Volume": 17720158,
+      "Trading_money": 5219919510,
+      "open": 294.5,
+      "max": 297.0,
+      "min": 292.0,
+      "close": 297.0,
+      "spread": 9.0,
+      "Trading_turnover": 23558
+    }
+  ]
+}

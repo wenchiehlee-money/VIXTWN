@@ -1,0 +1,18 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "date": "2025-07-04",
+      "stock_id": "2891",
+      "Trading_Volume": 44019225,
+      "Trading_money": 1960764872,
+      "open": 44.45,
+      "max": 44.8,
+      "min": 44.35,
+      "close": 44.5,
+      "spread": 0.1,
+      "Trading_turnover": 19714
+    }
+  ]
+}

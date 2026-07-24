@@ -1,0 +1,62 @@
+{
+  "last_updated": "2025-07-18T17:50:40.423976",
+  "completed_dates": {
+    "2025-04-01": {
+      "date": "2025-04-01",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20,
+      "enhanced_features": true
+    },
+    "2025-04-02": {
+      "date": "2025-04-02",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 10,
+      "enhanced_features": true
+    },
+    "2025-04-07": {
+      "date": "2025-04-07",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20,
+      "enhanced_features": true
+    },
+    "2025-04-08": {
+      "date": "2025-04-08",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20,
+      "enhanced_features": true
+    },
+    "2025-04-09": {
+      "date": "2025-04-09",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20,
+      "enhanced_features": true
+    },
+    "2025-04-10": {
+      "date": "2025-04-10",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20,
+      "enhanced_features": true
+    }
+  },
+  "failed_dates": {
+    "2025-04-03": "No data available",
+    "2025-04-04": "No data available"
+  },
+  "total_records": 220,
+  "api_calls_made": 208,
+  "rate_limit_hits": 0,
+  "enhanced_features": true,
+  "version": "1.1.0_enhanced"
+}

@@ -1,0 +1,14 @@
+{
+  "analysis_date": "2025-07-18T16:56:27.666243",
+  "files_analyzed": {
+    "individual_files": 20,
+    "aggregate_files": 20,
+    "margin_calls_files": 6
+  },
+  "data_variation": {
+    "individual_stocks": 27.885650885967312,
+    "market_aggregates": 7.920866557948364,
+    "margin_calls": 55.65542956991365
+  },
+  "quality_scores": {}
+}

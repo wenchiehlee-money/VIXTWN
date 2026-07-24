@@ -1,0 +1,105 @@
+{
+  "last_updated": "2025-07-18T20:11:31.688742",
+  "completed_dates": {
+    "2025-04-01": {
+      "date": "2025-04-01",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "official_twse_success": false,
+      "official_combined_success": false,
+      "total_records": 20,
+      "files_generated": [
+        "finmind_individual_20250401.csv",
+        "finmind_enhanced_aggregate_20250401.csv",
+        "finmind_margin_calls_20250401.csv"
+      ],
+      "complete_coverage": true
+    },
+    "2025-04-02": {
+      "date": "2025-04-02",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "official_twse_success": false,
+      "official_combined_success": false,
+      "total_records": 10,
+      "files_generated": [
+        "finmind_individual_20250402.csv",
+        "finmind_enhanced_aggregate_20250402.csv",
+        "finmind_margin_calls_20250402.csv"
+      ],
+      "complete_coverage": true
+    },
+    "2025-04-07": {
+      "date": "2025-04-07",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "official_twse_success": false,
+      "official_combined_success": false,
+      "total_records": 20,
+      "files_generated": [
+        "finmind_individual_20250407.csv",
+        "finmind_enhanced_aggregate_20250407.csv",
+        "finmind_margin_calls_20250407.csv"
+      ],
+      "complete_coverage": true
+    },
+    "2025-04-08": {
+      "date": "2025-04-08",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "official_twse_success": false,
+      "official_combined_success": false,
+      "total_records": 20,
+      "files_generated": [
+        "finmind_individual_20250408.csv",
+        "finmind_enhanced_aggregate_20250408.csv",
+        "finmind_margin_calls_20250408.csv"
+      ],
+      "complete_coverage": true
+    },
+    "2025-04-09": {
+      "date": "2025-04-09",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "official_twse_success": false,
+      "official_combined_success": false,
+      "total_records": 20,
+      "files_generated": [
+        "finmind_individual_20250409.csv",
+        "finmind_enhanced_aggregate_20250409.csv",
+        "finmind_margin_calls_20250409.csv"
+      ],
+      "complete_coverage": true
+    },
+    "2025-04-10": {
+      "date": "2025-04-10",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "official_twse_success": false,
+      "official_combined_success": false,
+      "total_records": 20,
+      "files_generated": [
+        "finmind_individual_20250410.csv",
+        "finmind_enhanced_aggregate_20250410.csv",
+        "finmind_margin_calls_20250410.csv"
+      ],
+      "complete_coverage": true
+    }
+  },
+  "failed_dates": {
+    "2025-04-03": "No data available from any source",
+    "2025-04-04": "No data available from any source"
+  },
+  "total_records": 110,
+  "api_calls_made": 115,
+  "rate_limit_hits": 0,
+  "enhanced_features": true,
+  "official_apis_enabled": true,
+  "version": "2.0.0_complete_enhanced"
+}

@@ -1,0 +1,30 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "date": "2025-07-07",
+      "stock_id": "2317",
+      "Trading_Volume": 24255997,
+      "Trading_money": 3893392715,
+      "open": 161.0,
+      "max": 162.0,
+      "min": 159.5,
+      "close": 161.0,
+      "spread": 0.0,
+      "Trading_turnover": 18640
+    },
+    {
+      "date": "2025-07-08",
+      "stock_id": "2317",
+      "Trading_Volume": 30781568,
+      "Trading_money": 4903079458,
+      "open": 160.5,
+      "max": 161.0,
+      "min": 158.5,
+      "close": 159.0,
+      "spread": -2.0,
+      "Trading_turnover": 23369
+    }
+  ]
+}

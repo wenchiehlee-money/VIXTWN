@@ -1,0 +1,30 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "date": "2025-04-08",
+      "stock_id": "3008",
+      "Trading_Volume": 1911358,
+      "Trading_money": 3827498680,
+      "open": 2000.0,
+      "max": 2055.0,
+      "min": 1985.0,
+      "close": 1985.0,
+      "spread": -220.0,
+      "Trading_turnover": 13453
+    },
+    {
+      "date": "2025-04-09",
+      "stock_id": "3008",
+      "Trading_Volume": 3109990,
+      "Trading_money": 5758665705,
+      "open": 1910.0,
+      "max": 1935.0,
+      "min": 1790.0,
+      "close": 1800.0,
+      "spread": -185.0,
+      "Trading_turnover": 14354
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+date,stock_id,margin_buy,cash_repay,margin_limit,margin_sell,current_balance,prev_balance,Note,OffsetLoanAndShort,ShortSaleBuy,ShortSaleCashRepayment,ShortSaleLimit,ShortSaleSell,ShortSaleTodayBalance,ShortSaleYesterdayBalance,fetch_date,fetch_time,source,stock_name
+2025-04-02,2330,467,23,6483183,550,25154,25260, ,72,24,0,6483183,25,70,69,2025-04-02,14:48:36,FinMind,2330
+2025-04-02,2317,1029,274,3472925,1525,95003,95773, ,16,181,0,3472925,480,1984,1685,2025-04-02,14:48:36,FinMind,2317
+2025-04-02,2454,190,21,400415,56,4608,4495, ,0,26,0,400415,14,72,84,2025-04-02,14:48:36,FinMind,2454
+2025-04-02,3008,20,0,33367,7,911,898, ,1,0,0,33367,0,0,0,2025-04-02,14:48:36,FinMind,3008
+2025-04-02,2382,324,14,965656,252,29926,29868,X ,3,194,3,965656,11,260,446,2025-04-02,14:48:36,FinMind,2382

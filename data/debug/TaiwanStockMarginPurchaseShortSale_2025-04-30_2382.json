@@ -1,0 +1,24 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "date": "2025-04-30",
+      "stock_id": "2382",
+      "MarginPurchaseBuy": 408,
+      "MarginPurchaseCashRepayment": 29,
+      "MarginPurchaseLimit": 965656,
+      "MarginPurchaseSell": 377,
+      "MarginPurchaseTodayBalance": 19395,
+      "MarginPurchaseYesterdayBalance": 19393,
+      "Note": " ",
+      "OffsetLoanAndShort": 11,
+      "ShortSaleBuy": 83,
+      "ShortSaleCashRepayment": 0,
+      "ShortSaleLimit": 965656,
+      "ShortSaleSell": 75,
+      "ShortSaleTodayBalance": 1094,
+      "ShortSaleYesterdayBalance": 1102
+    }
+  ]
+}

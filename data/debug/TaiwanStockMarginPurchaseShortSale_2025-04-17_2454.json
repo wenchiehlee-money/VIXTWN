@@ -1,0 +1,42 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "date": "2025-04-17",
+      "stock_id": "2454",
+      "MarginPurchaseBuy": 205,
+      "MarginPurchaseCashRepayment": 19,
+      "MarginPurchaseLimit": 400415,
+      "MarginPurchaseSell": 92,
+      "MarginPurchaseTodayBalance": 4189,
+      "MarginPurchaseYesterdayBalance": 4095,
+      "Note": " ",
+      "OffsetLoanAndShort": 0,
+      "ShortSaleBuy": 40,
+      "ShortSaleCashRepayment": 0,
+      "ShortSaleLimit": 400415,
+      "ShortSaleSell": 19,
+      "ShortSaleTodayBalance": 77,
+      "ShortSaleYesterdayBalance": 98
+    },
+    {
+      "date": "2025-04-18",
+      "stock_id": "2454",
+      "MarginPurchaseBuy": 114,
+      "MarginPurchaseCashRepayment": 0,
+      "MarginPurchaseLimit": 400415,
+      "MarginPurchaseSell": 141,
+      "MarginPurchaseTodayBalance": 4162,
+      "MarginPurchaseYesterdayBalance": 4189,
+      "Note": " ",
+      "OffsetLoanAndShort": 2,
+      "ShortSaleBuy": 8,
+      "ShortSaleCashRepayment": 0,
+      "ShortSaleLimit": 400415,
+      "ShortSaleSell": 10,
+      "ShortSaleTodayBalance": 79,
+      "ShortSaleYesterdayBalance": 77
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2024-07-22",
+  "margin_ratio": 2810922.75,
+  "margin_stock_value_nt": 254731301000.0,
+  "margin_balance_nt": 9062195.0,
+  "margin_balance_billions": 0.09062195,
+  "stocks_count": 20,
+  "sentiment": "正常",
+  "risk_level": "低",
+  "investment_signal": "觀望",
+  "margin_net_flow": -0.00175778,
+  "total_margin_activity": 0.00936289,
+  "warning_threshold": 140,
+  "danger_threshold": 130,
+  "panic_threshold": 120,
+  "calculation_time": "2025-07-24T15:17:51.433495"
+}

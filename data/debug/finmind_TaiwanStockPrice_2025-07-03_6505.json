@@ -1,0 +1,30 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "date": "2025-07-03",
+      "stock_id": "6505",
+      "Trading_Volume": 4489307,
+      "Trading_money": 173536722,
+      "open": 38.45,
+      "max": 39.05,
+      "min": 38.4,
+      "close": 38.7,
+      "spread": 0.2,
+      "Trading_turnover": 3376
+    },
+    {
+      "date": "2025-07-04",
+      "stock_id": "6505",
+      "Trading_Volume": 2794952,
+      "Trading_money": 106426681,
+      "open": 38.2,
+      "max": 38.55,
+      "min": 37.8,
+      "close": 37.85,
+      "spread": -0.85,
+      "Trading_turnover": 2776
+    }
+  ]
+}

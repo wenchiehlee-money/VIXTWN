@@ -1,0 +1,175 @@
+{
+  "last_updated": "2025-07-18T16:38:47.586544",
+  "completed_dates": {
+    "2024-07-10": {
+      "date": "2024-07-10",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2024-07-11": {
+      "date": "2024-07-11",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2024-07-12": {
+      "date": "2024-07-12",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 5
+    },
+    "2025-04-01": {
+      "date": "2025-04-01",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20
+    },
+    "2025-04-02": {
+      "date": "2025-04-02",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 10
+    },
+    "2025-04-07": {
+      "date": "2025-04-07",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20
+    },
+    "2025-04-08": {
+      "date": "2025-04-08",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20
+    },
+    "2025-04-09": {
+      "date": "2025-04-09",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20
+    },
+    "2025-04-10": {
+      "date": "2025-04-10",
+      "individual_success": true,
+      "aggregate_success": true,
+      "margin_calls_success": true,
+      "total_records": 20
+    },
+    "2025-04-11": {
+      "date": "2025-04-11",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 5
+    },
+    "2025-04-14": {
+      "date": "2025-04-14",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-15": {
+      "date": "2025-04-15",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-16": {
+      "date": "2025-04-16",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-17": {
+      "date": "2025-04-17",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-18": {
+      "date": "2025-04-18",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 5
+    },
+    "2025-04-21": {
+      "date": "2025-04-21",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-22": {
+      "date": "2025-04-22",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-23": {
+      "date": "2025-04-23",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-24": {
+      "date": "2025-04-24",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-25": {
+      "date": "2025-04-25",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 5
+    },
+    "2025-04-28": {
+      "date": "2025-04-28",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-29": {
+      "date": "2025-04-29",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 10
+    },
+    "2025-04-30": {
+      "date": "2025-04-30",
+      "individual_success": true,
+      "aggregate_success": true,
+      "total_records": 5
+    }
+  },
+  "failed_dates": {
+    "2024-07-10": "Error processing 2024-07-10: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().",
+    "2024-07-11": "Error processing 2024-07-11: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().",
+    "2024-07-12": "Error processing 2024-07-12: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().",
+    "2025-04-03": "No data available",
+    "2025-04-04": "No data available",
+    "2025-04-01": "Error processing 2025-04-01: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-02": "Error processing 2025-04-02: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-07": "Error processing 2025-04-07: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-08": "Error processing 2025-04-08: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-09": "Error processing 2025-04-09: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-10": "Error processing 2025-04-10: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-11": "Error processing 2025-04-11: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-14": "Error processing 2025-04-14: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-15": "Error processing 2025-04-15: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-16": "Error processing 2025-04-16: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-17": "Error processing 2025-04-17: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-18": "Error processing 2025-04-18: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-21": "Error processing 2025-04-21: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-22": "Error processing 2025-04-22: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-23": "Error processing 2025-04-23: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'",
+    "2025-04-24": "Error processing 2025-04-24: 'FinMindHistoricalFetcher' object has no attribute 'fetch_margin_calls_data'"
+  },
+  "total_records": 460,
+  "api_calls_made": 625,
+  "rate_limit_hits": 0
+}

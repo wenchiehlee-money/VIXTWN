@@ -1,0 +1,60 @@
+{
+  "msg": "success",
+  "status": 200,
+  "data": [
+    {
+      "TodayBalance": 6288080,
+      "YesBalance": 6257805,
+      "buy": 200173,
+      "date": "2025-04-29",
+      "name": "MarginPurchase",
+      "Return": 10069,
+      "sell": 159829
+    },
+    {
+      "TodayBalance": 187901,
+      "YesBalance": 188087,
+      "buy": 12666,
+      "date": "2025-04-29",
+      "name": "ShortSale",
+      "Return": 7234,
+      "sell": 19714
+    },
+    {
+      "TodayBalance": 209008974000,
+      "YesBalance": 208154193000,
+      "buy": 7824410000,
+      "date": "2025-04-29",
+      "name": "MarginPurchaseMoney",
+      "Return": 270020000,
+      "sell": 6699609000
+    },
+    {
+      "TodayBalance": 6324021,
+      "YesBalance": 6288075,
+      "buy": 209234,
+      "date": "2025-04-30",
+      "name": "MarginPurchase",
+      "Return": 6643,
+      "sell": 166645
+    },
+    {
+      "TodayBalance": 223452,
+      "YesBalance": 187901,
+      "buy": 15015,
+      "date": "2025-04-30",
+      "name": "ShortSale",
+      "Return": 3161,
+      "sell": 53727
+    },
+    {
+      "TodayBalance": 209669672000,
+      "YesBalance": 209008974000,
+      "buy": 7993945000,
+      "date": "2025-04-30",
+      "name": "MarginPurchaseMoney",
+      "Return": 238141000,
+      "sell": 7095106000
+    }
+  ]
+}

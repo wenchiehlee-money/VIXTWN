@@ -1,0 +1,380 @@
+{
+  "last_updated": "2025-07-30T18:26:28.727073",
+  "completed_dates": {
+    "2025-04-01": {
+      "date": "2025-04-01",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 40,
+      "files_generated": [
+        "finmind_individual_20250401.csv",
+        "finmind_enhanced_aggregate_20250401.csv",
+        "finmind_margin_calls_20250401.csv",
+        "finmind_stock_prices_20250401.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 2761058.96,
+      "market_sentiment": "正常"
+    },
+    "2025-04-02": {
+      "date": "2025-04-02",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 20,
+      "files_generated": [
+        "finmind_individual_20250402.csv",
+        "finmind_enhanced_aggregate_20250402.csv",
+        "finmind_margin_calls_20250402.csv",
+        "finmind_stock_prices_20250402.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 690132.43,
+      "market_sentiment": "正常"
+    },
+    "2025-04-07": {
+      "date": "2025-04-07",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 40,
+      "files_generated": [
+        "finmind_individual_20250407.csv",
+        "finmind_enhanced_aggregate_20250407.csv",
+        "finmind_margin_calls_20250407.csv",
+        "finmind_stock_prices_20250407.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 2433543.69,
+      "market_sentiment": "正常"
+    },
+    "2025-04-08": {
+      "date": "2025-04-08",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 40,
+      "files_generated": [
+        "finmind_individual_20250408.csv",
+        "finmind_enhanced_aggregate_20250408.csv",
+        "finmind_margin_calls_20250408.csv",
+        "finmind_stock_prices_20250408.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 2380103.7,
+      "market_sentiment": "正常"
+    },
+    "2025-04-09": {
+      "date": "2025-04-09",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 40,
+      "files_generated": [
+        "finmind_individual_20250409.csv",
+        "finmind_enhanced_aggregate_20250409.csv",
+        "finmind_margin_calls_20250409.csv",
+        "finmind_stock_prices_20250409.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 2651237.18,
+      "market_sentiment": "正常"
+    },
+    "2025-04-10": {
+      "date": "2025-04-10",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 40,
+      "files_generated": [
+        "finmind_individual_20250410.csv",
+        "finmind_enhanced_aggregate_20250410.csv",
+        "finmind_margin_calls_20250410.csv",
+        "finmind_stock_prices_20250410.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 2811404.79,
+      "market_sentiment": "正常"
+    },
+    "2024-07-17": {
+      "date": "2024-07-17",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 40,
+      "files_generated": [
+        "finmind_individual_20240717.csv",
+        "finmind_enhanced_aggregate_20240717.csv",
+        "finmind_margin_calls_20240717.csv",
+        "finmind_stock_prices_20240717.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 2858843.73,
+      "market_sentiment": "正常"
+    },
+    "2024-07-18": {
+      "date": "2024-07-18",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 40,
+      "files_generated": [
+        "finmind_individual_20240718.csv",
+        "finmind_enhanced_aggregate_20240718.csv",
+        "finmind_margin_calls_20240718.csv",
+        "finmind_stock_prices_20240718.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 2845097.28,
+      "market_sentiment": "正常"
+    },
+    "2024-07-19": {
+      "date": "2024-07-19",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 20,
+      "files_generated": [
+        "finmind_individual_20240719.csv",
+        "finmind_enhanced_aggregate_20240719.csv",
+        "finmind_margin_calls_20240719.csv",
+        "finmind_stock_prices_20240719.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 707433.18,
+      "market_sentiment": "正常"
+    },
+    "2024-07-22": {
+      "date": "2024-07-22",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 40,
+      "files_generated": [
+        "finmind_individual_20240722.csv",
+        "finmind_enhanced_aggregate_20240722.csv",
+        "finmind_margin_calls_20240722.csv",
+        "finmind_stock_prices_20240722.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 2810922.75,
+      "market_sentiment": "正常"
+    },
+    "2024-07-23": {
+      "date": "2024-07-23",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 20,
+      "files_generated": [
+        "finmind_individual_20240723.csv",
+        "finmind_enhanced_aggregate_20240723.csv",
+        "finmind_margin_calls_20240723.csv",
+        "finmind_stock_prices_20240723.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 708109.2,
+      "market_sentiment": "正常"
+    },
+    "2025-07-01": {
+      "date": "2025-07-01",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 60,
+      "files_generated": [
+        "finmind_individual_20250701.csv",
+        "finmind_enhanced_aggregate_20250701.csv",
+        "finmind_margin_calls_20250701.csv",
+        "finmind_stock_prices_20250701.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 146.0,
+      "market_sentiment": "正常"
+    },
+    "2025-07-02": {
+      "date": "2025-07-02",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 60,
+      "files_generated": [
+        "finmind_individual_20250702.csv",
+        "finmind_enhanced_aggregate_20250702.csv",
+        "finmind_margin_calls_20250702.csv",
+        "finmind_stock_prices_20250702.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 146.0,
+      "market_sentiment": "正常"
+    },
+    "2025-07-03": {
+      "date": "2025-07-03",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 60,
+      "files_generated": [
+        "finmind_individual_20250703.csv",
+        "finmind_enhanced_aggregate_20250703.csv",
+        "finmind_margin_calls_20250703.csv",
+        "finmind_stock_prices_20250703.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 146.0,
+      "market_sentiment": "正常"
+    },
+    "2025-07-04": {
+      "date": "2025-07-04",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 26,
+      "files_generated": [
+        "finmind_individual_20250704.csv",
+        "finmind_enhanced_aggregate_20250704.csv",
+        "finmind_margin_calls_20250704.csv",
+        "finmind_stock_prices_20250704.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 145.25,
+      "market_sentiment": "正常"
+    },
+    "2025-07-07": {
+      "date": "2025-07-07",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 60,
+      "files_generated": [
+        "finmind_individual_20250707.csv",
+        "finmind_enhanced_aggregate_20250707.csv",
+        "finmind_margin_calls_20250707.csv",
+        "finmind_stock_prices_20250707.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 146.0,
+      "market_sentiment": "正常"
+    },
+    "2025-07-08": {
+      "date": "2025-07-08",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 60,
+      "files_generated": [
+        "finmind_individual_20250708.csv",
+        "finmind_enhanced_aggregate_20250708.csv",
+        "finmind_margin_calls_20250708.csv",
+        "finmind_stock_prices_20250708.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 146.0,
+      "market_sentiment": "正常"
+    },
+    "2025-07-09": {
+      "date": "2025-07-09",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 60,
+      "files_generated": [
+        "finmind_individual_20250709.csv",
+        "finmind_enhanced_aggregate_20250709.csv",
+        "finmind_margin_calls_20250709.csv",
+        "finmind_stock_prices_20250709.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 146.0,
+      "market_sentiment": "正常"
+    },
+    "2025-07-28": {
+      "date": "2025-07-28",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 60,
+      "files_generated": [
+        "finmind_individual_20250728.csv",
+        "finmind_enhanced_aggregate_20250728.csv",
+        "finmind_margin_calls_20250728.csv",
+        "finmind_stock_prices_20250728.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 146.0,
+      "market_sentiment": "正常"
+    },
+    "2025-07-29": {
+      "date": "2025-07-29",
+      "finmind_individual_success": true,
+      "finmind_aggregate_success": true,
+      "finmind_margin_calls_success": true,
+      "stock_prices_success": true,
+      "margin_ratio_calculated": true,
+      "total_records": 50,
+      "files_generated": [
+        "finmind_individual_20250729.csv",
+        "finmind_enhanced_aggregate_20250729.csv",
+        "finmind_margin_calls_20250729.csv",
+        "finmind_stock_prices_20250729.csv"
+      ],
+      "complete_coverage": true,
+      "margin_ratio": 145.45,
+      "market_sentiment": "正常"
+    }
+  },
+  "failed_dates": {
+    "2025-04-03": "沒有任何數據源可用",
+    "2025-04-04": "沒有任何數據源可用",
+    "2024-07-24": "沒有任何數據源可用"
+  },
+  "total_records": 1174,
+  "api_calls_made": 884,
+  "rate_limit_hits": 0,
+  "margin_ratio_calculations": 27,
+  "enhanced_features": true,
+  "margin_ratio_enabled": true,
+  "version": "2.1.0_vixtwn_enhanced",
+  "free_tier_mode": true,
+  "free_tier_calls": 347,
+  "premium_failures": 6
+}

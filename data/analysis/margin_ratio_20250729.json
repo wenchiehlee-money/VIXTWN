@@ -1,0 +1,14 @@
+{
+  "date": "2025-07-29",
+  "margin_ratio": 145.9,
+  "sentiment": "警戒",
+  "risk_level": "中",
+  "investment_signal": "觀望",
+  "total_margin_stock_value": 72180022000,
+  "margin_balance_nt": 6862271,
+  "stocks_count": 9,
+  "avg_price": 1154.89,
+  "median_price": 1155.0,
+  "calculation_time": "2025-07-30T18:30:47.115146",
+  "calculation_method": "aggregate_data"
+}
