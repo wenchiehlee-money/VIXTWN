@@ -975,6 +975,14 @@ class VIXTWNEnhancedHistoricalFetcher:
 
 def main():
     """VIXTWN增強版CLI介面 - 免費版友好"""
+    import sys as _sys
+    _sys.path.append("/app/projects/Secret-Deck/scripts")
+    try:
+        from secret_loader import load_from_secret
+    except ImportError:
+        pass
+    else:
+        load_from_secret()
     env_path = Path('.env')
     if env_path.exists():
         load_dotenv(env_path)
